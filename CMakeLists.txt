@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildDuo VERSION 1.0.0)
+project(KlangbildDuo VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ juce_add_plugin(KlangbildDuo
     PLUGIN_CODE Kbdu
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Duo"
+    PLUGIN_NAME "KB Duo"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
