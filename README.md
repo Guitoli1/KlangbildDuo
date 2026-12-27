@@ -23,6 +23,7 @@ gebaut mit [JUCE](https://juce.com) und dem offiziellen [NeuralAmpModelerCore](h
 
 ### Tipps
 - Für Mix-Sounds möglichst Profile mit gleichem Pegel/Gain-Struktur nehmen und mit *Pegel A/B* angleichen.
+- Steht der Mischregler ganz auf A oder B, schläft das andere Profil nach 2 s – das halbiert die Rechenleistung.
 - Klingt die Mischung dünner als jeder Kanal allein → **Phase B** umschalten.
 - Auf einer Mono-Spur als **Mono → Stereo** einsetzen, damit der Stereo-Modus funktioniert.
 - Danach eine Boxensimulation (IR) einsetzen, falls die Profile ohne Box erstellt wurden.
