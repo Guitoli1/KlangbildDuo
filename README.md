@@ -11,7 +11,7 @@ gebaut mit [JUCE](https://juce.com) und dem offiziellen [NeuralAmpModelerCore](h
 | Bereich | Regler | Was passiert |
 |---|---|---|
 | **Eingang** | Eingang, Noise Gate | Pegel vor beiden Modellen; Gate erkennt am trockenen Eingang und wirkt hinter den Modellen (grüne Lampe = offen) |
-| **Kanal A / B** | Laden, Leeren, Gain, Pegel | je ein `.nam`-Profil; Lampe leuchtet, wenn geladen. *Laden* öffnet deine Sammlung als Liste und Klangkarte (von Clean bis High-Gain, dunkel bis hell): Klick lädt sofort zum Probehören, *Übernehmen* behält die Wahl. Dateien lassen sich auch einfach auf die linke/rechte Hälfte ziehen |
+| **Kanal A / B** | Laden, Leeren, Gain, Pegel | je ein `.nam`-Profil; Lampe leuchtet, wenn geladen. *Laden* öffnet deine Sammlung als Liste und Klangkarte (von Clean bis High-Gain, dunkel bis hell): Klick lädt sofort zum Probehören, *Übernehmen* behält die Wahl. Dateien lassen sich auch einfach auf die linke/rechte Hälfte ziehen. Klick auf den Stern links in der Zeile vergibt **Sterne und eine Notiz**, danach lässt sich filtern, sortieren und suchen (dieselben wie in Kompass) |
 | **Mischung** | A/B, Modus, Phase B, Lautheit angleichen | **Mix**: stufenloses Überblenden (gleiche Leistung). **Stereo**: A links, B rechts – der A/B-Regler wirkt dann als Balance. **Phase B** dreht B um, falls sich die Amps gegenseitig auslöschen. **Lautheit angleichen** bringt Profile mit Lautheits-Angabe auf −18 dB |
 | **Ausgang** | Ausgang | Gesamtpegel, VU-Meter (0 VU = −18 dBFS) |
 
